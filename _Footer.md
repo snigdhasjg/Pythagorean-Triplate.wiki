@@ -1,0 +1,1 @@
+![Tree](https://github.com/snigdhasjg/Pythagorean-Triplate/blob/master/Image/fig.png)
